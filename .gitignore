@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# StatsBomb cache (data files we don't commit)
+out/
+*.json
+
+# dbt (will use later)
+target/
+dbt_packages/
+logs/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
